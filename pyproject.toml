@@ -211,6 +211,8 @@ override-dependencies = [
     "pip>=26.1.1",
     "paramiko>=5.0.0",
     "starlette>=1.0.1",
+    # scrapegraph-py 2.x removed Client class; pin until upstream fixes type ignores
+    "scrapegraph-py>=1.46.0,<2",
 ]
 
 [tool.uv.workspace]
