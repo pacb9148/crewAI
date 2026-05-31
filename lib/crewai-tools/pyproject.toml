@@ -123,6 +123,9 @@ oxylabs = [
 mongodb = [
     "pymongo>=4.13"
 ]
+scavio = [
+    "scavio>=0.1.0",
+]
 mysql = [
     "pymysql>=1.1.1"
 ]
